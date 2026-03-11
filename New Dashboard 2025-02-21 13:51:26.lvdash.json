@@ -1,0 +1,45 @@
+{
+  "datasets": [
+    {
+      "name": "b0ae7289",
+      "displayName": "event_layer",
+      "queryLines": [
+        "SELECT * FROM hpims_prod.`events-layer_silver`.event_layer"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "499e78e7",
+      "displayName": "Untitled page",
+      "layout": [
+        {
+          "widget": {
+            "name": "3cb469be",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "b0ae7289",
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {}
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 6
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS"
+    }
+  ]
+}
